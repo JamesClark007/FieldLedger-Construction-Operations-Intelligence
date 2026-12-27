@@ -1,0 +1,15 @@
+task_id,project_id,name,owner,status,percent_complete,start_date,due_date,priority
+T-001,P-1001,Playground equipment inspection,Morgan Diaz,In Progress,55,2026-12-01,2026-12-22,High
+T-002,P-1001,Final irrigation tie-in,Jamie Park,Open,0,2026-12-18,2027-01-05,Medium
+T-003,P-1001,Concrete path punch list,Chris Allen,In Progress,75,2026-12-10,2026-12-29,High
+T-004,P-1002,Utility coordination sign-off,Alex Morgan,Blocked,0,2026-11-20,2026-12-19,Critical
+T-005,P-1002,Pool mechanical room rough-in,Drew Scott,In Progress,45,2026-12-05,2027-01-12,High
+T-006,P-1002,Landscape procurement,Jamie Park,Open,0,2026-12-15,2027-01-18,Medium
+T-007,P-1003,Tree installation and staking,Taylor Brooks,In Progress,65,2026-12-02,2026-12-24,High
+T-008,P-1003,Final mulch and cleanup,Chris Allen,Open,0,2026-12-20,2027-01-09,Low
+T-009,P-1004,Bridge deck formwork,Casey Nguyen,In Progress,58,2026-12-01,2027-01-08,Critical
+T-010,P-1004,Subcontractor safety documentation,Riley Carter,Blocked,0,2026-12-12,2026-12-21,High
+T-011,P-1004,Utility relocation inspection,Sam Patel,Open,0,2026-12-20,2027-01-15,High
+T-012,P-1005,Wall cap installation,Riley Carter,In Progress,85,2026-12-01,2026-12-23,Medium
+T-013,P-1005,Owner walkthrough,Jordan Lee,Open,0,2026-12-21,2027-01-03,Medium
+T-014,P-1006,Long-lead irrigation materials,Sam Patel,Open,0,2026-12-15,2027-02-01,Medium

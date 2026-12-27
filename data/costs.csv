@@ -1,0 +1,15 @@
+cost_id,project_id,cost_code,description,vendor,record_type,amount,transaction_date
+C-001,P-1001,03-3000,Concrete and paving materials,Metro Concrete,actual,1015000,2026-12-18
+C-002,P-1001,32-1800,Playground equipment,PlaySafe Supply,committed,310000,2026-12-19
+C-003,P-1001,32-9000,Landscape subcontract,GreenLine Partners,committed,185000,2026-12-15
+C-004,P-1002,22-0000,Pool mechanical equipment,Aqua Systems,actual,1180000,2026-12-17
+C-005,P-1002,31-0000,Earthwork and grading,Texas Siteworks,actual,470000,2026-12-10
+C-006,P-1002,32-0000,Landscape package,GreenLine Partners,committed,530000,2026-12-21
+C-007,P-1003,32-9000,Trees and plant material,North Texas Nursery,actual,620000,2026-12-19
+C-008,P-1003,32-9200,Irrigation subcontract,FlowRight Irrigation,committed,210000,2026-12-20
+C-009,P-1004,05-5000,Structural steel,DFW Steelworks,actual,2210000,2026-12-16
+C-010,P-1004,31-2000,Bridge excavation,Texas Siteworks,actual,680000,2026-12-12
+C-011,P-1004,03-3000,Concrete subcontract,Metro Concrete,committed,875000,2026-12-20
+C-012,P-1005,04-2000,Masonry materials,Republic Supply,actual,510000,2026-12-18
+C-013,P-1005,32-3100,Gate and fence package,Secure Perimeter,committed,145000,2026-12-18
+C-014,P-1006,32-8400,Irrigation controllers,FlowRight Irrigation,committed,85000,2026-12-20

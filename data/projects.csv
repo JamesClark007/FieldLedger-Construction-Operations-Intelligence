@@ -1,0 +1,7 @@
+project_id,name,business_unit,client,location,status,contract_value,budget,percent_complete,start_date,target_end_date,project_manager
+P-1001,North Creek Park Improvements,General Contracting,City of McKinney,McKinney TX,In Progress,2850000,2320000,68,2026-04-01,2027-02-15,Jordan Lee
+P-1002,Westhaven Amenity Center,Civil Construction,Westhaven Communities,Frisco TX,In Progress,4120000,3380000,42,2026-02-15,2027-04-30,Alex Morgan
+P-1003,Preston Ridge Streetscape,Commercial Landscaping,Preston Ridge Development,Plano TX,In Progress,1680000,1390000,81,2026-05-10,2027-01-20,Taylor Brooks
+P-1004,Trinity Greenway Bridge,General Contracting,City of Dallas,Dallas TX,In Progress,5350000,4510000,57,2026-01-12,2027-06-30,Casey Nguyen
+P-1005,Southgate Entry and Wall Package,Masonry and Fencing,Southgate Properties,Allen TX,In Progress,940000,760000,93,2026-03-01,2026-12-20,Riley Carter
+P-1006,Lakeside Park Irrigation Renewal,Commercial Landscaping,Lakeside Municipal District,The Colony TX,Planning,720000,590000,8,2026-11-15,2027-05-31,Sam Patel
