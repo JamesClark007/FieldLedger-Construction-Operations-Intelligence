@@ -170,14 +170,3 @@ The test suite covers the cost/schedule rules, CSV contract validation, transact
 4. Replace SQLite with Azure SQL; place source extracts in Azure Blob Storage; use Azure Functions or Data Factory for scheduled orchestration and Azure Monitor / Application Insights for observability.
 5. Add row-level access rules, audit history, data retention, approval workflow and a documented data owner for each field.
 6. Evaluate the AI assistant with a curated set of real business questions and expected answers before exposing it broadly.
-
-## Interview demo flow (3–4 minutes)
-
-1. Open the dashboard and explain that project cost arithmetic is deterministic, not left to a language model.
-2. Point to a flagged project and open it. Walk through actual cost, commitments, percent complete and the EAC/CPI assumptions.
-3. Show an overdue/blocked task and explain how the signal translates into a concrete follow-up for a project manager.
-4. Generate the portfolio brief. Explain that Azure OpenAI is optional; the same application remains useful without it.
-5. Import one of the provided CSVs. Mention validation, foreign keys, upsert behavior and transaction rollback.
-6. Open `/docs` and show the API contract and test suite.
-
-**Honest positioning:** This portfolio demonstrates Python, SQL/SQLite, API design, data validation, test-driven business logic, AI integration patterns and a practical Azure migration plan. The Azure deployment and live ERP connectors are design targets, not implemented integrations in this local demo.
